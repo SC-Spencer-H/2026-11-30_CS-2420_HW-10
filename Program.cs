@@ -45,6 +45,70 @@ internal class Program
 {
     static void Main()
     {
+        WeightedGraph graph = new();
+        graph.AddEdge(0,1,7);
+        graph.AddEdge(0,2,9);
+        graph.AddEdge(0,3,14);
+        graph.AddEdge(0,4,12);
+        graph.AddEdge(3,4,10);
+        graph.AddEdge(1,4,15);
+        graph.AddEdge(1,5,20);
+        graph.AddEdge(2,3,5);
+        graph.AddEdge(2,4,13);
+        graph.AddEdge(4,5,25);
+
+        Console.WriteLine();
+
+        List<MstEdge> prim0 = graph.Prim(0);
+        int total0 = prim0.Sum(e => e.Weight);
+        List<string> formattedEdges0 = prim0.Select(e => $"{(SanpeteTown)e.From} - {(SanpeteTown)e.To}: {e.Weight}").ToList();
+        Console.WriteLine("Prim's algorithm MST (start = 0)");
+        foreach (string s in formattedEdges0)
+        {
+            Console.WriteLine(s);
+        }
+        Console.WriteLine($"Total weight: {total0}");
+        Console.WriteLine();
+
+        List<MstEdge> prim5 = graph.Prim(5);
+        int total5 = prim5.Sum(e => e.Weight);
+        List<string> formattedEdges5 = prim5.Select(e => $"{(SanpeteTown)e.From} - {(SanpeteTown)e.To}: {e.Weight}").ToList();
+        Console.WriteLine("Prim's algorithm MST (start = 5)");
+        foreach (string s in formattedEdges5)
+        {
+            Console.WriteLine(s);
+        }
+        Console.WriteLine($"Total weight: {total5}");
+        Console.WriteLine();
         
+        Console.WriteLine("Disconnected Fairview added:");
+        graph.AddVertex(6);
+        try
+        {
+            graph.Prim(0);
+        }
+        catch (InvalidDataException e)
+        {
+            Console.WriteLine(e.Message);
+        }
+
+        Console.WriteLine();
+
+        // B5
+        // The big O of this implementation of Prim's algorithm is O(E log V). The E is there because 
+        // we check every edge to see if we've already visited the destination before we add it to the queue.
+        // The log comes from adding to the priority queue, which depends on the number of vertices we have to connect 
+        // with the spanning tree
+    }
+
+    public enum SanpeteTown
+    {
+        Ephraim, 
+        Manti,
+        SpringCity,
+        MtPleasant,
+        Moroni,
+        Gunnison,
+        Fairview
     }
 }

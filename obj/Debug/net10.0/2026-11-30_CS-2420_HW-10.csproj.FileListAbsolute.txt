@@ -1,0 +1,15 @@
+C:\Users\school\Desktop\School\2026-FALL\CS-2420\2026-11-30_CS-2420_HW-10\bin\Debug\net10.0\2026-11-30_CS-2420_HW-10.exe
+C:\Users\school\Desktop\School\2026-FALL\CS-2420\2026-11-30_CS-2420_HW-10\bin\Debug\net10.0\2026-11-30_CS-2420_HW-10.deps.json
+C:\Users\school\Desktop\School\2026-FALL\CS-2420\2026-11-30_CS-2420_HW-10\bin\Debug\net10.0\2026-11-30_CS-2420_HW-10.runtimeconfig.json
+C:\Users\school\Desktop\School\2026-FALL\CS-2420\2026-11-30_CS-2420_HW-10\bin\Debug\net10.0\2026-11-30_CS-2420_HW-10.dll
+C:\Users\school\Desktop\School\2026-FALL\CS-2420\2026-11-30_CS-2420_HW-10\bin\Debug\net10.0\2026-11-30_CS-2420_HW-10.pdb
+C:\Users\school\Desktop\School\2026-FALL\CS-2420\2026-11-30_CS-2420_HW-10\obj\Debug\net10.0\2026-11-30_CS-2420_HW-10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\school\Desktop\School\2026-FALL\CS-2420\2026-11-30_CS-2420_HW-10\obj\Debug\net10.0\2026-11-30_CS-2420_HW-10.AssemblyInfoInputs.cache
+C:\Users\school\Desktop\School\2026-FALL\CS-2420\2026-11-30_CS-2420_HW-10\obj\Debug\net10.0\2026-11-30_CS-2420_HW-10.AssemblyInfo.cs
+C:\Users\school\Desktop\School\2026-FALL\CS-2420\2026-11-30_CS-2420_HW-10\obj\Debug\net10.0\2026-11-30_CS-2420_HW-10.csproj.CoreCompileInputs.cache
+C:\Users\school\Desktop\School\2026-FALL\CS-2420\2026-11-30_CS-2420_HW-10\obj\Debug\net10.0\2026-11-30_CS-2420_HW-10.sourcelink.json
+C:\Users\school\Desktop\School\2026-FALL\CS-2420\2026-11-30_CS-2420_HW-10\obj\Debug\net10.0\2026-11-30_CS-2420_HW-10.dll
+C:\Users\school\Desktop\School\2026-FALL\CS-2420\2026-11-30_CS-2420_HW-10\obj\Debug\net10.0\refint\2026-11-30_CS-2420_HW-10.dll
+C:\Users\school\Desktop\School\2026-FALL\CS-2420\2026-11-30_CS-2420_HW-10\obj\Debug\net10.0\2026-11-30_CS-2420_HW-10.pdb
+C:\Users\school\Desktop\School\2026-FALL\CS-2420\2026-11-30_CS-2420_HW-10\obj\Debug\net10.0\2026-11-30_CS-2420_HW-10.genruntimeconfig.cache
+C:\Users\school\Desktop\School\2026-FALL\CS-2420\2026-11-30_CS-2420_HW-10\obj\Debug\net10.0\ref\2026-11-30_CS-2420_HW-10.dll
